@@ -6,12 +6,19 @@ body {
 .FirstBox {
     text-align: center;
     border: 2px solid #ffad18;
-    height: 30px;
+    height: auto;
     margin-left: 5px;
     margin-right: 5px;
     padding: auto;
     background-color: #ffad18;
     color: black;
+}
+
+.TextTitle {
+    margin:0%;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 2vh;
 }
 
 .SecondBox {
